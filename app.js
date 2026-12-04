@@ -18,6 +18,11 @@
   window.addEventListener("scroll", onScroll, { passive: true });
 
   // Mobile navigation drawer
+  const ICON_MENU =
+    '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>';
+  const ICON_CLOSE =
+    '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+
   const setMenuOpen = (open) => {
     if (!navToggle || !mainNav) return;
     mainNav.classList.toggle("is-open", open);
@@ -26,7 +31,7 @@
       "aria-label",
       open ? "Cerrar menú de navegación" : "Abrir menú de navegación"
     );
-    document.body.style.overflow = open ? "hidden" : "";
+    navToggle.innerHTML = open ? ICON_CLOSE : ICON_MENU;
   };
 
   if (navToggle && mainNav) {
@@ -37,6 +42,16 @@
 
     mainNav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => setMenuOpen(false));
+    });
+
+    document.addEventListener("click", (event) => {
+      if (
+        mainNav.classList.contains("is-open") &&
+        !mainNav.contains(event.target) &&
+        !navToggle.contains(event.target)
+      ) {
+        setMenuOpen(false);
+      }
     });
 
     document.addEventListener("keydown", (event) => {
@@ -130,7 +145,7 @@
 
     copyAddressBtn.addEventListener("click", async () => {
       const addr =
-        copyAddressBtn.dataset.address || "Pl. Casino, 12, 30150 La Alberca, Murcia";
+        copyAddressBtn.dataset.address || "Plaza del Casino, 12, 30150 La Alberca, Murcia";
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) {
           await navigator.clipboard.writeText(addr);
