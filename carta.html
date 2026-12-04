@@ -99,6 +99,14 @@
       <p>Prueba con otro término como «marinera», «alcachofa», «gamba», «chuletón» o «bogavante».</p>
       <button type="button" id="reset-filters-btn" class="btn btn--brown">Ver toda la carta</button>
     </div>
+
+    <section class="allergen-legend" aria-labelledby="allergen-heading">
+      <div class="allergen-legend-head">
+        <h3 id="allergen-heading">Leyenda de alérgenos</h3>
+        <p>Pulsa los símbolos en cualquier plato para ver su significado</p>
+      </div>
+      <ul id="allergen-legend-list" class="allergen-legend-grid"></ul>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -141,6 +149,31 @@
       <img id="modal-img" src="" alt="">
       <div class="modal-caption">
         <h3 id="modal-title"></h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal con la leyenda de alérgenos -->
+  <div id="allergen-modal" class="photo-modal" role="dialog" aria-modal="true" aria-labelledby="allergen-modal-title"
+    hidden>
+    <div class="photo-modal-backdrop" id="allergen-modal-backdrop"></div>
+    <div class="allergen-modal-box">
+      <div class="allergen-modal-header">
+        <div>
+          <h3 id="allergen-modal-title">Leyenda de alérgenos</h3>
+          <p id="allergen-modal-subtitle">Símbolos oficiales de los 14 alérgenos</p>
+        </div>
+        <button type="button" id="allergen-modal-close" class="allergen-modal-close" aria-label="Cerrar leyenda">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <ul id="allergen-modal-list" class="allergen-modal-grid"></ul>
+      <div class="allergen-modal-footer">
+        <button type="button" id="allergen-modal-done" class="btn btn--brown btn--sm">Cerrar</button>
       </div>
     </div>
   </div>

@@ -60,6 +60,7 @@
   <main id="contenido-principal">
     <!-- Hero mobile-first: foto del restaurante arriba en móvil + logotipo animado con fuego vivo -->
     <section id="inicio" class="hero">
+      <div class="hero-team-backdrop" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="hero-brand-emblem">
@@ -384,10 +385,12 @@
         </div>
 
         <div class="map-card">
-          <iframe class="map-frame"
-            title="Mapa de ubicación de Restaurante El Asador en Plaza Casino 12, La Alberca, Murcia"
-            src="https://www.google.com/maps?q=Restaurante+El+Asador,+Pl.+Casino,+12,+30150+La+Alberca,+Murcia&output=embed"
-            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-frame-wrap">
+            <iframe class="map-frame"
+              title="Mapa de ubicación de Restaurante El Asador en Plaza Casino 12, La Alberca, Murcia"
+              src="https://www.google.com/maps?q=Restaurante+El+Asador,+Pl.+Casino,+12,+30150+La+Alberca,+Murcia&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
           <div class="map-footer">
             <div>
               <strong>Pl. Casino, 12 · La Alberca</strong>

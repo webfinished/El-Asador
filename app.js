@@ -151,4 +151,30 @@
       }
     });
   }
+
+  // Keep Google Maps embed wide enough on mobile so its native place & rating card displays
+  const mapWrap = document.querySelector(".map-frame-wrap");
+  const mapFrame = mapWrap ? mapWrap.querySelector(".map-frame") : null;
+  if (mapWrap && mapFrame) {
+    const MAP_MIN_CARD_WIDTH = 460;
+    const MAP_BASE_HEIGHT = 410;
+    const syncMapFrame = () => {
+      const w = mapWrap.clientWidth;
+      if (w > 0 && w < MAP_MIN_CARD_WIDTH) {
+        const scale = w / MAP_MIN_CARD_WIDTH;
+        mapFrame.style.width = `${MAP_MIN_CARD_WIDTH}px`;
+        mapFrame.style.height = `${Math.round(MAP_BASE_HEIGHT / scale)}px`;
+        mapFrame.style.transform = `scale(${scale})`;
+      } else {
+        mapFrame.style.width = "100%";
+        mapFrame.style.height = "100%";
+        mapFrame.style.transform = "";
+      }
+    };
+    syncMapFrame();
+    window.addEventListener("resize", syncMapFrame);
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(syncMapFrame).observe(mapWrap);
+    }
+  }
 })();

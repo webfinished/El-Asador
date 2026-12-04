@@ -172,7 +172,7 @@ const ASADOR_MENU = [
   },
   {
     id: "carnes",
-    title: "Nuestras carnes",
+    title: "Carnes",
     subtitle: "Brasas, vaca madurada, asados por encargo y guisos caseros",
     photos: [
       { src: "assets/camara-carnes.jpg", label: "Selección de vacuno en cámara de maduración" },
@@ -218,7 +218,7 @@ const ASADOR_MENU = [
   },
   {
     id: "arroces",
-    title: "Nuestros arroces",
+    title: "Arroces",
     subtitle: "Mínimo 2 personas en mesa · También disponibles para llevar",
     photos: [
       { src: "assets/arroz-chuleton.jpg", label: "Arroz en paella con chuletón madurado" },
@@ -266,7 +266,7 @@ const ASADOR_MENU = [
   },
   {
     id: "postres",
-    title: "Nuestros postres",
+    title: "Postres",
     subtitle: "Repostería casera y dulces tradicionales de Murcia",
     photos: [
       { src: "assets/postre-surtido.jpg", label: "Surtido de postres caseros" },
