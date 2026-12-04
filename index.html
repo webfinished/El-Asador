@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Restaurante El Asador de La Alberca (Pl. Casino, 12, Murcia). Tradición y cultura: brasas, del mar, arroces, bodega, terraza y carta digital.">
+  <meta name="theme-color" content="#6C5126">
+  <title>Restaurante El Asador — Tradición y cultura | La Alberca, Murcia</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#contenido-principal" class="skip-link">Ir al contenido principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link" aria-label="Restaurante El Asador — Ir al inicio">
+        <img src="assets/isotipo-asador-brown.png" alt="Emblema de El Asador de La Alberca" class="brand-crest"
+          width="46" height="46">
+        <span class="brand-title-group">
+          <span class="brand-name">El Asador</span>
+          <span class="brand-sub">La Alberca · Murcia</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#cocina" class="nav-link">Cocina</a>
+        <a href="#local" class="nav-link">El Local</a>
+        <a href="#para-llevar" class="nav-link">Para llevar</a>
+        <a href="#horarios" class="nav-link">Horarios</a>
+        <a href="#ubicacion" class="nav-link">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="carta.html" class="btn btn--brown btn--sm">
+          <span>Ver carta</span>
+        </a>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav"
+          aria-label="Abrir menú de navegación">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero mobile-first: foto del restaurante arriba en móvil + logotipo animado con fuego vivo -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-brand-emblem">
+            <svg class="hero-crest-svg" viewBox="0 0 200 200" width="128" height="128"
+              aria-label="Emblema animado con llama viva de El Asador de La Alberca">
+              <defs>
+                <clipPath id="asador-crest-clip">
+                  <circle cx="100" cy="100" r="95" />
+                </clipPath>
+                <radialGradient id="hearth-glow" cx="50%" cy="78%" r="65%">
+                  <stop offset="0%" stop-color="#FF8C3B" stop-opacity="0.58" />
+                  <stop offset="55%" stop-color="#BA4018" stop-opacity="0.24" />
+                  <stop offset="100%" stop-color="#3C2B12" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="flame-outer-grad" x1="50%" y1="100%" x2="50%" y2="0%">
+                  <stop offset="0%" stop-color="#F2722E" />
+                  <stop offset="36%" stop-color="#FFD08A" />
+                  <stop offset="82%" stop-color="#FAF6EE" />
+                  <stop offset="100%" stop-color="#FFFFFF" />
+                </linearGradient>
+                <linearGradient id="flame-core-grad" x1="50%" y1="100%" x2="50%" y2="0%">
+                  <stop offset="0%" stop-color="#FFE4B5" />
+                  <stop offset="55%" stop-color="#FFFDF8" />
+                  <stop offset="100%" stop-color="#FFFFFF" />
+                </linearGradient>
+              </defs>
+
+              <circle cx="100" cy="100" r="96" fill="#3C2B12" stroke="#F7F3EC" stroke-opacity="0.55"
+                stroke-width="2.5" />
+
+              <g clip-path="url(#asador-crest-clip)">
+                <circle class="crest-ember-glow" cx="100" cy="118" r="88" fill="url(#hearth-glow)" />
+
+                <g class="crest-flame-outer">
+                  <path fill="url(#flame-outer-grad)"
+                    d="M100.5,22.5 Q100.0,14.0 105.0,20.0 Q110.0,26.0 111.5,30.0 Q113.0,34.0 113.5,41.0 Q114.0,48.0 111.0,58.5 Q108.0,69.0 97.5,87.0 Q87.0,105.0 86.0,109.5 Q85.0,114.0 85.5,118.0 Q86.0,122.0 89.0,126.0 Q92.0,130.0 95.5,131.5 Q99.0,133.0 105.5,133.0 Q112.0,133.0 116.0,130.5 Q120.0,128.0 121.5,124.5 Q123.0,121.0 121.5,111.5 Q120.0,102.0 120.0,89.0 Q120.0,76.0 122.5,69.5 Q125.0,63.0 125.5,70.0 Q126.0,77.0 128.0,83.5 Q130.0,90.0 137.0,103.0 Q144.0,116.0 145.5,121.5 Q147.0,127.0 147.0,133.0 Q147.0,139.0 145.0,144.5 Q143.0,150.0 140.0,153.5 Q137.0,157.0 135.0,153.5 Q133.0,150.0 133.0,148.0 Q133.0,146.0 132.0,145.5 Q131.0,145.0 130.5,153.0 Q130.0,161.0 126.5,161.5 Q123.0,162.0 122.5,161.0 Q122.0,160.0 122.5,157.0 Q123.0,154.0 126.0,149.0 Q129.0,144.0 129.0,139.5 Q129.0,135.0 127.0,133.5 Q125.0,132.0 124.0,136.0 Q123.0,140.0 119.0,144.0 Q115.0,148.0 112.5,153.0 Q110.0,158.0 109.5,163.0 Q109.0,168.0 111.5,172.5 Q114.0,177.0 110.5,182.5 Q107.0,188.0 106.5,193.0 Q106.0,198.0 101.5,198.0 Q97.0,198.0 94.5,197.0 Q92.0,196.0 92.0,189.5 Q92.0,183.0 86.0,171.0 Q80.0,159.0 78.5,151.5 Q77.0,144.0 75.0,148.5 Q73.0,153.0 73.0,162.5 Q73.0,172.0 74.0,175.0 Q75.0,178.0 74.5,181.5 Q74.0,185.0 73.0,186.0 Q72.0,187.0 63.5,180.0 Q55.0,173.0 55.0,171.0 Q55.0,169.0 59.0,163.0 Q63.0,157.0 67.0,147.0 Q71.0,137.0 70.5,130.5 Q70.0,124.0 65.5,118.0 Q61.0,112.0 61.0,117.5 Q61.0,123.0 59.0,128.0 Q57.0,133.0 50.0,140.5 Q43.0,148.0 42.5,146.0 Q42.0,144.0 42.5,133.0 Q43.0,122.0 46.0,113.0 Q49.0,104.0 56.5,91.5 Q64.0,79.0 78.0,64.0 Q92.0,49.0 95.0,44.5 Q98.0,40.0 99.5,35.5 Q101.0,31.0 100.5,22.5 Z" />
+                </g>
+
+                <g class="crest-flame-core">
+                  <path fill="url(#flame-core-grad)" opacity="0.9"
+                    d="M100.5,22.5 Q100.0,14.0 105.0,20.0 Q110.0,26.0 111.5,30.0 Q113.0,34.0 113.5,41.0 Q114.0,48.0 111.0,58.5 Q108.0,69.0 97.5,87.0 Q87.0,105.0 86.0,109.5 Q85.0,114.0 85.5,118.0 Q86.0,122.0 89.0,126.0 Q92.0,130.0 95.5,131.5 Q99.0,133.0 105.5,133.0 Q112.0,133.0 116.0,130.5 Q120.0,128.0 121.5,124.5 Q123.0,121.0 121.5,111.5 Q120.0,102.0 120.0,89.0 Q120.0,76.0 122.5,69.5 Q125.0,63.0 125.5,70.0 Q126.0,77.0 128.0,83.5 Q130.0,90.0 137.0,103.0 Q144.0,116.0 145.5,121.5 Q147.0,127.0 147.0,133.0 Q147.0,139.0 145.0,144.5 Q143.0,150.0 140.0,153.5 Q137.0,157.0 135.0,153.5 Q133.0,150.0 133.0,148.0 Q133.0,146.0 132.0,145.5 Q131.0,145.0 130.5,153.0 Q130.0,161.0 126.5,161.5 Q123.0,162.0 122.5,161.0 Q122.0,160.0 122.5,157.0 Q123.0,154.0 126.0,149.0 Q129.0,144.0 129.0,139.5 Q129.0,135.0 127.0,133.5 Q125.0,132.0 124.0,136.0 Q123.0,140.0 119.0,144.0 Q115.0,148.0 112.5,153.0 Q110.0,158.0 109.5,163.0 Q109.0,168.0 111.5,172.5 Q114.0,177.0 110.5,182.5 Q107.0,188.0 106.5,193.0 Q106.0,198.0 101.5,198.0 Q97.0,198.0 94.5,197.0 Q92.0,196.0 92.0,189.5 Q92.0,183.0 86.0,171.0 Q80.0,159.0 78.5,151.5 Q77.0,144.0 75.0,148.5 Q73.0,153.0 73.0,162.5 Q73.0,172.0 74.0,175.0 Q75.0,178.0 74.5,181.5 Q74.0,185.0 73.0,186.0 Q72.0,187.0 63.5,180.0 Q55.0,173.0 55.0,171.0 Q55.0,169.0 59.0,163.0 Q63.0,157.0 67.0,147.0 Q71.0,137.0 70.5,130.5 Q70.0,124.0 65.5,118.0 Q61.0,112.0 61.0,117.5 Q61.0,123.0 59.0,128.0 Q57.0,133.0 50.0,140.5 Q43.0,148.0 42.5,146.0 Q42.0,144.0 42.5,133.0 Q43.0,122.0 46.0,113.0 Q49.0,104.0 56.5,91.5 Q64.0,79.0 78.0,64.0 Q92.0,49.0 95.0,44.5 Q98.0,40.0 99.5,35.5 Q101.0,31.0 100.5,22.5 Z" />
+                </g>
+
+                <circle class="crest-spark crest-spark--1" cx="78" cy="128" r="2.2" fill="#FFD394" />
+                <circle class="crest-spark crest-spark--2" cx="122" cy="116" r="1.8" fill="#FFF2D6" />
+                <circle class="crest-spark crest-spark--3" cx="98" cy="102" r="2" fill="#FFB26B" />
+              </g>
+            </svg>
+
+            <img src="assets/wordmark-light.png" alt="El Asador de La Alberca" class="hero-wordmark-img" width="240"
+              height="83">
+          </div>
+
+          <p class="hero-motto">Tradición y cultura</p>
+
+          <h1 class="hero-title">Brasas, lonja y cocina murciana</h1>
+
+          <p class="hero-loc-line">Pl. Casino, 12 · La Alberca, Murcia · 4,0 ★</p>
+
+          <div class="hero-actions">
+            <a href="carta.html" class="btn btn--ivory">
+              <span>Ver carta digital</span>
+            </a>
+            <a href="tel:+34968841462" class="btn btn--outline-light">
+              <span>Reservar · 968 84 14 62</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-photo-stage">
+          <img src="assets/salon-comedor.jpg"
+            alt="Salón comedor vestido de mantel blanco en Restaurante El Asador de La Alberca" width="814"
+            height="890" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Pilares de nuestra cocina -->
+    <section id="cocina" class="section section--linen">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Nuestra cocina</h2>
+          <p class="section-lead">Producto de lonja y huerta, fuego vivo y recetas de siempre.</p>
+        </header>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-media">
+              <img src="assets/marisco-lonja.jpg" alt="Mariscos y pescados frescos sobre hielo en El Asador"
+                loading="lazy">
+            </div>
+            <div class="pillar-body">
+              <span class="pillar-tag">Lonja y costa</span>
+              <h3 class="pillar-title">Del Mar</h3>
+              <p class="pillar-desc">Mariscos y pescados frescos del día: gamba blanca, calamar nacional, pulpo y
+                fritura.</p>
+              <a href="carta.html#mar" class="pillar-link">Ver Del Mar en la carta</a>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-media">
+              <img src="assets/camara-carnes.jpg" alt="Cámara de maduración de carnes selección Riscales en El Asador"
+                loading="lazy">
+            </div>
+            <div class="pillar-body">
+              <span class="pillar-tag">Brasa y cuchara</span>
+              <h3 class="pillar-title">Nuestras carnes</h3>
+              <p class="pillar-desc">Chuletón madurado, entrecot a la piedra, chuletillas de lechal, pollo a la brasa y
+                rabo de toro.</p>
+              <a href="carta.html#carnes" class="pillar-link">Ver carnes en la carta</a>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-media">
+              <img src="assets/arroz-bogavante.jpg" alt="Arroz con bogavante en paella de El Asador" loading="lazy">
+            </div>
+            <div class="pillar-body">
+              <span class="pillar-tag">De tierra y mar</span>
+              <h3 class="pillar-title">Nuestros arroces</h3>
+              <p class="pillar-desc">Arroz con bogavante, caldero del Mar Menor, a banda, negro con sepia y fideuá.</p>
+              <a href="carta.html#arroces" class="pillar-link">Ver arroces en la carta</a>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-media">
+              <img src="assets/alcachofas-pinones.jpg"
+                alt="Alcachofas confitadas con piñones tostados acompañadas de vino tinto" loading="lazy">
+            </div>
+            <div class="pillar-body">
+              <span class="pillar-tag">Barra y bodega</span>
+              <h3 class="pillar-title">Entrantes, sugerencias y vinos</h3>
+              <p class="pillar-desc">Marineras, salazones, alcachofas de temporada, quesos con higos, postres y vinos
+                D.O.</p>
+              <a href="carta.html#entrantes" class="pillar-link">Ver entrantes y bodega</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-banner">
+          <div>
+            <h3>Consulta la carta completa con fotos y precios</h3>
+            <p>Filtra por categoría, busca platos o revisa los disponibles para llevar.</p>
+          </div>
+          <a href="carta.html" class="btn btn--brown">Abrir carta digital</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- El Local y Video -->
+    <section id="local" class="section section--brown">
+      <div class="container local-grid">
+        <div class="reel-frame">
+          <video id="asador-reel" class="reel-video" autoplay muted loop playsinline disablepictureinpicture
+            poster="assets/salon-comedor.jpg" aria-label="Recorrido por la terraza, la barra y el salón de El Asador">
+            <source src="assets/el-asador-recorrido.mp4" type="video/mp4">
+          </video>
+          <button type="button" id="reel-toggle-btn" class="reel-toggle" aria-pressed="false">
+            <span id="reel-toggle-label">Pausar vídeo</span>
+          </button>
+        </div>
+
+        <div class="local-content">
+          <header class="section-header" style="margin-bottom: 0;">
+            <h2 class="section-title">Amplia terraza con barra tradicional y comedor privado</h2>
+          </header>
+
+          <ul class="local-features">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Terraza exterior en la Plaza del Casino</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Comedor privado para grupos</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Bodega Jumilla, Ribera, Rioja y blancos</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Ideal para tapear y ver deportes</span>
+            </li>
+          </ul>
+
+          <div class="local-photos-row">
+            <figure class="local-photo">
+              <img src="assets/tartar-atun.jpg" alt="Tartar servido en El Asador de La Alberca" loading="lazy">
+              <figcaption>Cocina de producto en barra y mesa</figcaption>
+            </figure>
+            <figure class="local-photo">
+              <img src="assets/bodega-vinos.jpg" alt="Caja de madera con vinos Barahonda, Lualma y El Bicho Raro"
+                loading="lazy">
+              <figcaption>Selección de bodega propia</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Take Away -->
+    <section id="para-llevar" class="section section--white">
+      <div class="container">
+        <div class="takeaway-card">
+          <div>
+            <h2 class="section-title">El Asador para llevar</h2>
+            <p class="section-lead">Llama y recoge en el restaurante nuestros arroces, brasas y tapas caseras.</p>
+            <div class="takeaway-actions">
+              <a href="carta.html?modo=takeaway" class="btn btn--brown">Ver carta para llevar</a>
+              <a href="tel:+34968841466" class="btn btn--outline-dark">Pedir · 968 84 14 66</a>
+            </div>
+          </div>
+
+          <div class="takeaway-highlights">
+            <div class="takeaway-chip">
+              <strong>Pollo a la brasa</strong>
+              <span>12,00 €</span>
+            </div>
+            <div class="takeaway-chip">
+              <strong>Chuletas de cordero</strong>
+              <span>14,00 € (ración)</span>
+            </div>
+            <div class="takeaway-chip">
+              <strong>Arroces y caldero</strong>
+              <span>Desde 10,00 €</span>
+            </div>
+            <div class="takeaway-chip">
+              <strong>Entrantes y postres</strong>
+              <span>Desde 2,00 €</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horarios y Ubicación -->
+    <section id="horarios" class="section section--linen">
+      <div class="container info-location-grid">
+        <div class="panel-card">
+          <h2 class="panel-title">Horarios y contacto</h2>
+
+          <ul class="hours-list">
+            <li>
+              <span class="hours-day">Lunes</span>
+              <span class="hours-closed">Cerrado</span>
+            </li>
+            <li>
+              <span class="hours-day">Martes</span>
+              <span class="hours-time">08:00 – 18:00</span>
+            </li>
+            <li>
+              <span class="hours-day">Miércoles</span>
+              <span class="hours-time">08:00 – 18:00</span>
+            </li>
+            <li>
+              <span class="hours-day">Jueves</span>
+              <span class="hours-time">08:00 – 00:00</span>
+            </li>
+            <li>
+              <span class="hours-day">Viernes</span>
+              <span class="hours-time">08:00 – 00:00</span>
+            </li>
+            <li>
+              <span class="hours-day">Sábado</span>
+              <span class="hours-time">08:00 – 00:00</span>
+            </li>
+            <li>
+              <span class="hours-day">Domingo</span>
+              <span class="hours-time">08:00 – 18:00</span>
+            </li>
+          </ul>
+
+          <p class="hours-footnote">Horario de invierno · Excepto vísperas y festivos.</p>
+
+          <div class="kitchen-hours">
+            <strong>Horario de cocina</strong>
+            <span>Mediodías: 13:00 – 16:00 h · Cenas (jueves a sábado): 20:00 – 24:00 h</span>
+          </div>
+
+          <div class="contact-stack" id="ubicacion">
+            <div class="contact-row">
+              <span class="contact-label">Dirección</span>
+              <span class="contact-value">Pl. Casino, 12, 30150 La Alberca, Murcia</span>
+              <div class="copy-row">
+                <button type="button" class="copy-btn" id="copy-address-btn"
+                  data-address="Pl. Casino, 12, 30150 La Alberca, Murcia">Copiar dirección</button>
+                <span class="copy-status" id="copy-address-status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Reservas y restaurante</span>
+              <a href="tel:+34968841462" class="contact-value">968 84 14 62</a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Pedidos para llevar (Take Away)</span>
+              <a href="tel:+34968841466" class="contact-value">968 84 14 66</a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Instagram</span>
+              <a href="https://www.instagram.com/restaurante_elasador/" target="_blank" rel="noopener noreferrer"
+                class="contact-value">@restaurante_elasador</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe class="map-frame"
+            title="Mapa de ubicación de Restaurante El Asador en Plaza Casino 12, La Alberca, Murcia"
+            src="https://www.google.com/maps?q=Restaurante+El+Asador,+Pl.+Casino,+12,+30150+La+Alberca,+Murcia&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-footer">
+            <div>
+              <strong>Pl. Casino, 12 · La Alberca</strong>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--ink-muted);">30150 Murcia</p>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Restaurante+El+Asador+Pl.+Casino+12+La+Alberca+Murcia"
+              target="_blank" rel="noopener noreferrer" class="btn btn--brown btn--sm">
+              Cómo llegar en Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand-wrap">
+          <img src="assets/logo-asador-light.png" alt="El Asador de La Alberca" class="footer-logo" width="82"
+            height="94" loading="lazy">
+          <p class="footer-motto">«Tradición y cultura»</p>
+        </div>
+        <nav class="footer-links" aria-label="Enlaces del pie de página">
+          <a href="carta.html">Carta digital</a>
+          <a href="#cocina">Cocina</a>
+          <a href="#local">El Local</a>
+          <a href="#para-llevar">Para llevar</a>
+          <a href="#horarios">Horarios</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Restaurante El Asador · Pl. Casino, 12, 30150 La Alberca, Murcia</p>
+        <p>
+          Reservas: <a href="tel:+34968841462">968 84 14 62</a> ·
+          Para llevar: <a href="tel:+34968841466">968 84 14 66</a> ·
+          <a href="https://www.instagram.com/restaurante_elasador/" target="_blank"
+            rel="noopener noreferrer">@restaurante_elasador</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+
+</html>
